@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T01:55:57.389832+00:00",
+  "last_updated": "2026-12-11T17:58:51.506758+00:00",
   "vehicles": [
     {
       "vin": "3C6UR5FJ6NG305274",
@@ -7,16 +7,16 @@
       "make": "Ram",
       "model": "2500",
       "nickname": null,
-      "odometer_mi": 168960.7,
-      "range_mi": 82.6,
-      "fuel_pct": 18,
+      "odometer_mi": 168961.3,
+      "range_mi": 67.7,
+      "fuel_pct": 17,
       "fuel_low": false,
-      "battery_v": 14.0,
+      "battery_v": 14.4,
       "tires_psi": {
-        "front_left": 64.0,
-        "front_right": 62.0,
-        "rear_left": 62.0,
-        "rear_right": 62.0
+        "front_left": 56.0,
+        "front_right": 54.0,
+        "rear_left": 57.0,
+        "rear_right": 57.0
       },
       "tires_warning": {
         "front_left": false,
