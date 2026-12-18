@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T19:40:09.716599+00:00",
+  "last_updated": "2026-12-18T23:34:03.264339+00:00",
   "vehicles": [
     {
       "vin": "3C6UR5FJ6NG305274",
@@ -8,14 +8,14 @@
       "model": "2500",
       "nickname": null,
       "odometer_mi": 169419.9,
-      "range_mi": 295.2,
-      "fuel_pct": 76,
+      "range_mi": 294.5,
+      "fuel_pct": 77,
       "fuel_low": false,
       "battery_v": 14.2,
       "tires_psi": {
         "front_left": 60.0,
         "front_right": 58.0,
-        "rear_left": 59.0,
+        "rear_left": 60.0,
         "rear_right": 59.0
       },
       "tires_warning": {
